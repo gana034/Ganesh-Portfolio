@@ -1,0 +1,2 @@
+# Ganesh Portfolio V3
+Open index.html locally for preview. For voice recognition use a supported browser (Chrome/Edge) on HTTPS or localhost, with microphone permission. G-One uses local keyword matching, not a generative AI service. No API key is required. For GitHub Pages or Vercel, upload the contents of this folder at the site root; no build command is needed. Preserve the assets directory. Review resume and credential details before publishing. External links and live voice recognition have not been verified.
